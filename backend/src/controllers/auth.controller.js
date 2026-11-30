@@ -193,7 +193,7 @@ export const googleCallback = async (req, res) => {
 
 
 
-        return res.redirect(config.NODE_ENV ? "https://snitch-jet.vercel.app/" : "/");
+        return res.redirect(config.NODE_ENV ? "https://snitch-phi.vercel.app/" : "/");
 
     } catch (err) {
         console.log(err)
