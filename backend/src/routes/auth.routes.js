@@ -20,7 +20,7 @@ authRouter.get('/google',
 authRouter.get('/google/callback',
     passport.authenticate('google', {
         session: false,
-        failureRedirect: config.NODE_ENV === "production" ? 'https://snitch-rb7o.onrender.com/login' : "/login"
+        failureRedirect: config.NODE_ENV === "production" ? 'https://snitch-xlvg.onrender.com/login' : "/login"
     }),
     googleCallback
 );
