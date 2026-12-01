@@ -21,7 +21,7 @@ app.use(express.json())
 
 app.use(cors(
     {
-        origin: "https://snitch-phi.vercel.app",
+        origin: "https://snitch-one-tau.vercel.app",
         // origin:"http://localhost:5173",
         credentials: true
     }
